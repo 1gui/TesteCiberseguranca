@@ -32,7 +32,14 @@ Através desse ambiente vulnerável e controlado, foi possível observar na prá
 
 📸 Evidências
 
-![Teste com Medusa](./imagens/medusa.png)
+(./imagens/brutal_force.png)
+(./imagens/enum4.png)
+(./imagens/enum4_2.png)
+(./imagens/medusa1.png)
+(./imagens/pass.png)
+(./imagens/spray.png)
+(./imagens/spray_1.png)
+(./imagens/users.png)
 
 !Evidência dos testes realizados
 
